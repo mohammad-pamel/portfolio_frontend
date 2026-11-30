@@ -90,7 +90,7 @@ export default async function ProjectDetailsPage({ params }: PageProps) {
             {project.title}
           </h1>
           {project.shortDescription && (
-            <p className="mt-4 text-lg leading-8 text-muted">{project.shortDescription}</p>
+            <p className="mt-4 text-lg text-justify hyphens-auto leading-8 text-muted">{project.shortDescription}</p>
           )}
 
           <div className="mt-6 flex flex-wrap gap-3">
@@ -140,7 +140,7 @@ export default async function ProjectDetailsPage({ params }: PageProps) {
                 <h2 className="mb-3 font-display text-2xl font-semibold tracking-tight">
                   Overview
                 </h2>
-                <TextBody section={{ paragraphs: parsed.intro, bullets: [] }} className="md:text-lg md:leading-8" />
+                <TextBody section={{ paragraphs: parsed.intro, bullets: [] }} className="md:text-lg md:leading-8 text-justify hyphens-auto" />
               </div>
             )}
 

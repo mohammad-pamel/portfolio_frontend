@@ -1,7 +1,7 @@
 import type { ApiResponse } from "@/types";
 
-// const BASE_URL = process.env.NEXT_PUBLIC_API_BASE_URL;
-const BASE_URL = process.env.API_BASE_URL;
+const BASE_URL = process.env.NEXT_PUBLIC_API_BASE_URL;
+// const BASE_URL = process.env.API_BASE_URL;
 
 // Pages are rebuilt in the background at most once per this many seconds.
 export const REVALIDATE_SECONDS = 300;
@@ -15,8 +15,8 @@ export async function apiGet<T>(
   tags: string[] = [],
 ): Promise<T | null> {
   if (!BASE_URL) {
-    // console.error("NEXT_PUBLIC_API_BASE_URL is not set");
-    console.error("API_BASE_URL is not set");
+    console.error("NEXT_PUBLIC_API_BASE_URL is not set");
+    // console.error("API_BASE_URL is not set");
     return null;
   }
 

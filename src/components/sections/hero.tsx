@@ -35,7 +35,7 @@ export default function Hero({ profile, resume, socials }: HeroProps) {
           </h1>
 
           {profile.shortBio && (
-            <p className="mt-6 max-w-xl text-base leading-8 text-muted md:text-lg">
+            <p className="mt-6 max-w-xl text-base leading-8 md:text-lg text-justify hyphens-auto  text-muted md:text-lg">
               {profile.shortBio}
             </p>
           )}

@@ -38,7 +38,7 @@ export default function ProjectCard({ project }: { project: Project }) {
       <div className="flex flex-1 flex-col p-6">
         <h3 className="text-xl font-semibold tracking-tight">{project.title}</h3>
         {project.shortDescription && (
-          <p className="mt-2 line-clamp-3 text-sm leading-6 text-muted">
+          <p className="mt-2 line-clamp-3 text-sm leading-6 text-justify hyphens-auto text-muted ">
             {project.shortDescription}
           </p>
         )}

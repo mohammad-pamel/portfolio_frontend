@@ -31,7 +31,7 @@ export default function ServiceCard({
           {String(index + 1).padStart(2, "0")}
         </span>
         <h3 className="mt-2 text-xl font-semibold tracking-tight">{service.title}</h3>
-        <p className="mt-2 line-clamp-4 text-sm leading-6 text-muted">
+        <p className="mt-2 line-clamp-4 text-sm text-justify hyphens-auto leading-6 text-muted">
           {service.shortDescription ?? service.description}
         </p>
         {price && (
