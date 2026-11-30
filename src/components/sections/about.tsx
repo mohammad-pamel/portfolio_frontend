@@ -143,7 +143,7 @@ export default function About({ profile, categories, resume }: AboutProps) {
             </blockquote>
           )}
 
-          {tags.length > 0 && (
+          {/* {tags.length > 0 && (
             <ul className="mt-6 flex flex-wrap gap-2">
               {tags.map((tag) => (
                 <li key={tag} className={chip}>
@@ -151,7 +151,19 @@ export default function About({ profile, categories, resume }: AboutProps) {
                 </li>
               ))}
             </ul>
-          )}
+          )} */}
+
+          <ul className="mt-6 flex flex-wrap gap-2">
+                <li className={chip}>
+                  FRONTEND
+                </li>
+                <li className={chip}>
+                  BACKEND
+                </li>
+                <li className={chip}>
+                  FULL STACK
+                </li>
+            </ul>
 
           {resume.view && (
             <a href={resume.view} target="_blank" rel="noopener noreferrer" className={`${ctaPrimary} mt-8`}>
