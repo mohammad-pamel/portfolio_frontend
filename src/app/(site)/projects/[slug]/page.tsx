@@ -93,7 +93,7 @@ export default async function ProjectDetailsPage({ params }: PageProps) {
             <p className="mt-4 text-lg text-justify hyphens-auto leading-8 text-muted">{project.shortDescription}</p>
           )}
 
-          <div className="mt-6 flex flex-wrap gap-3">
+          <div className="mt-6 grid grid-cols-1 md:grid-cols-3 gap-3">
             {project.liveUrl && (
               <a
                 href={project.liveUrl}

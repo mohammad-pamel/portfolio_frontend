@@ -21,7 +21,7 @@ export default function Hero({ profile, resume, socials }: HeroProps) {
     <section id="home" className="relative overflow-hidden py-14 md:py-24">
       <div aria-hidden className="bg-grid absolute inset-0 -z-10" />
 
-      <div className="mx-auto grid max-w-7xl items-center gap-14 px-5 md:px-8 lg:grid-cols-[1.1fr_0.9fr]">
+      <div className="mx-auto grid max-w-7xl items-center gap-14 px-5  md:grid-cols-[1.1fr_0.9fr]">
         <div>
           <p className="flex items-center gap-3 font-mono text-sm text-accent">
             <span aria-hidden className="h-px w-8 bg-accent/60" />

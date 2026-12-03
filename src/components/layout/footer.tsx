@@ -49,7 +49,7 @@ export default async function Footer() {
             )}
           </div>
 
-          <nav aria-label="Footer" className="flex flex-wrap gap-x-7 gap-y-3 md:justify-center">
+          <nav aria-label="Footer" className="grid md:flex md:flex-wrap gap-x-7 gap-y-3 md:justify-center">
             {links.map((link) => (
               <Link
                 key={link.href}
@@ -86,7 +86,10 @@ export default async function Footer() {
           <p className="inline-flex items-center gap-2">
             Designed &amp; Built with
             <FiHeart size={14} aria-hidden className="text-accent-light" />
+            <span>
+
             by {name}
+            </span>
           </p>
           <p>© {new Date().getFullYear()} All rights reserved.</p>
         </div>

@@ -53,7 +53,7 @@ export default function ProjectCard({ project }: { project: Project }) {
           </ul>
         )}
 
-        <div className="mx-auto flex flex-wrap items-center gap-3 pt-6">
+        <div className="grid grid-cols-[1.2fr_1.2fr_0.2fr_0.2fr] items-center gap-2 pt-6">
           {project.liveUrl && (
             <a
               href={project.liveUrl}
