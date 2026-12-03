@@ -42,7 +42,7 @@ function InfoRow({
 export default function ContactSection({ profile, socials }: ContactSectionProps) {
   return (
     <Section id="contact" title="Get In Touch" description="Tell me about your project or role. I usually reply within a day." >
-      <div className="grid gap-8 md:grid-cols-[1fr_1fr]">
+      <div className="grid gap-8 mx-auto md:grid-cols-[1fr_1fr]">
         <div className="space-y-10 rounded-2xl border border-line bg-surface p-4 md:p-8">
           <ul className="space-y-5">
             {profile.email && (
