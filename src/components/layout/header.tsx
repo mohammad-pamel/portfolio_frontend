@@ -23,9 +23,19 @@ export default async function Header() {
   return (
     <header className="sticky top-0 z-40 border-b border-line/70 bg-paper/90 backdrop-blur-sm">
       <div className="mx-auto grid h-16 max-w-7xl grid-cols-[1fr_auto] items-center gap-4 px-5 md:px-8 lg:grid-cols-[1fr_auto_1fr]">
-        <Link href="/" className="truncate text-lg font-bold tracking-tight">
+        {/* <Link href="/" className="truncate text-lg font-bold tracking-tight">
           {brand}
-        </Link>
+        </Link> */}
+
+<Link
+  href="/"
+  className="group relative truncate text-lg font-bold tracking-tight"
+>
+  <span className="relative inline-block bg-gradient-to-r from-accent via-foreground to-accent bg-[length:200%_auto] bg-clip-text text-transparent transition-all duration-500 group-hover:animate-[gradient_3s_linear_infinite]">
+    {brand}
+  </span>
+</Link>
+
 
         <NavLinks links={links} />
 

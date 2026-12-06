@@ -4,9 +4,10 @@ import TypeWriter from "@/components/client/typewriter";
 import Image from "@/components/shared/safe-image";
 import SocialIcon from "@/components/shared/social-icon";
 import type { ResumeLinks } from "@/lib/resume";
-import { ctaPrimary, ctaSecondary, iconButton, monoLabel } from "@/lib/styles";
+import { ctaPrimary, ctaSecondary, ctaSmallSecondary, iconButton, monoLabel } from "@/lib/styles";
 import { splitRoles } from "@/lib/utils";
 import type { Profile, SocialLink } from "@/types";
+import { TypingText } from "../shared/typing-text";
 
 interface HeroProps {
   profile: Profile;
@@ -23,10 +24,17 @@ export default function Hero({ profile, resume, socials }: HeroProps) {
 
       <div className="mx-auto grid max-w-7xl items-center gap-14 px-5  md:grid-cols-[1.1fr_0.9fr]">
         <div>
-          <p className="flex items-center gap-3 font-mono text-sm text-accent">
+          {/* <p className="flex items-center gap-3 font-mono text-sm text-accent">
             <span aria-hidden className="h-px w-8 bg-accent/60" />
             <TypeWriter words={roles.length > 0 ? roles : [profile.title]} />
-          </p>
+          </p> */}
+
+<p className="flex items-center gap-3 font-mono text-sm text-accent">
+  <span aria-hidden className="h-px w-8 bg-accent/60" />
+
+  <TypingText text={profile.title || "Full Stack Developer"} />
+</p>
+
 
           <h1 className="mt-6 text-4xl font-bold leading-[1.1] tracking-tight sm:text-5xl lg:text-6xl">
             Hi, I’m
@@ -96,10 +104,19 @@ export default function Hero({ profile, resume, socials }: HeroProps) {
             <div aria-hidden className="absolute inset-0 bg-gradient-to-t from-black/65 via-transparent to-transparent" />
 
             {profile.isAvailable && (
-              <span className="absolute left-4 top-4 inline-flex items-center gap-2 rounded-full bg-white/15 px-3.5 py-1.5 font-mono text-xs text-white backdrop-blur-sm">
-                <span aria-hidden className="size-1.5 rounded-full bg-emerald-400" />
-                Available for Hire
+              // <span className={`absolute left-4 top-4 inline-flex items-center gap-2 rounded-full ${ctaSecondary} px-3.5 py-1.5 font-mono text-xs text-white backdrop-blur-sm`}>
+              //   <span aria-hidden className="size-2  rounded-full bg-emerald-400" />
+              //   Available for Hire
+              //   </span>
+
+            <span className={`absolute left-4 top-4 inline-flex items-center gap-2 rounded-full ${ctaSecondary} px-3.5 py-1.5 font-mono text-xs text-white backdrop-blur-sm`}>
+              <span className="relative flex size-2">
+                <span className="absolute inline-flex size-full animate-ping rounded-full bg-emerald-400 opacity-75" />
+                <span className="relative inline-flex size-2 rounded-full bg-emerald-400 shadow-[0_0_10px_3px_rgba(52,211,153,0.7)]" />
               </span>
+              Available for Hire
+            </span>
+
             )}
 
             {profile.yearsExperience > 0 && (
