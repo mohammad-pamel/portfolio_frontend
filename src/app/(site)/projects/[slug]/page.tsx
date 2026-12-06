@@ -128,7 +128,7 @@ export default async function ProjectDetailsPage({ params }: PageProps) {
               fill
               priority
               sizes="(min-width: 1152px) 1088px, 100vw"
-              className="object-cover"
+              className="object-contain"
             />
           </div>
         )}
@@ -214,7 +214,7 @@ export default async function ProjectDetailsPage({ params }: PageProps) {
                     alt={image.altText ?? `${project.title} screenshot`}
                     fill
                     sizes="(min-width: 1152px) 540px, (min-width: 640px) 50vw, 100vw"
-                    className="object-cover"
+                    className="object-contain"
                   />
                 </div>
               ))}
